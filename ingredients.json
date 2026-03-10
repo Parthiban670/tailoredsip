@@ -1,0 +1,16 @@
+
+[
+  { "type": "milk", "name": "Dairy Milk", "price": 0.5, "inStock": true },
+  { "type": "milk", "name": "Oat Milk", "price": 1.0, "inStock": true },
+  { "type": "milk", "name": "Almond Milk", "price": 1.0, "inStock": true },
+  { "type": "milk", "name": "Soy Milk", "price": 0.75, "inStock": true },
+  { "type": "flavor", "name": "Vanilla", "price": 0.5, "inStock": true },
+  { "type": "flavor", "name": "Caramel", "price": 0.5, "inStock": true },
+  { "type": "flavor", "name": "Hazelnut", "price": 0.5, "inStock": true },
+  { "type": "flavor", "name": "Mocha", "price": 0.75, "inStock": true },
+  { "type": "flavor", "name": "Peppermint", "price": 0.75, "inStock": false },
+  { "type": "topping", "name": "Whipped Cream", "price": 0.75, "inStock": true },
+  { "type": "topping", "name": "Chocolate Drizzle", "price": 0.5, "inStock": true },
+  { "type": "topping", "name": "Caramel Drizzle", "price": 0.5, "inStock": true },
+  { "type": "topping", "name": "Cinnamon", "price": 0.25, "inStock": false }
+]

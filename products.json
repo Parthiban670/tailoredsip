@@ -1,0 +1,15 @@
+
+[
+  { "type": "coffee", "id": "classic-espresso", "name": "Classic Espresso", "description": "A rich and aromatic shot of pure coffee.", "price": 2.50, "image": "/images/classic_espresso.jpg", "imageHint": "espresso shot" },
+  { "type": "coffee", "id": "caramel-latte", "name": "Caramel Latte", "description": "Espresso with steamed milk and a sweet caramel swirl.", "price": 4.50, "image": "/images/caramel_latte.jpg", "imageHint": "latte art" },
+  { "type": "coffee", "id": "iced-mocha", "name": "Iced Mocha", "description": "Chilled espresso, milk, and chocolate over ice.", "price": 4.75, "image": "/images/iced_mocha.jpg", "imageHint": "iced coffee" },
+  { "type": "coffee", "id": "flat-white", "name": "Flat White", "description": "Velvety microfoam over a shot of espresso.", "price": 4.00, "image": "/images/flat_white.jpg", "imageHint": "flat white coffee" },
+  { "type": "coffee", "id": "americano", "name": "Americano", "description": "Espresso shots topped with hot water.", "price": 3.00, "image": "/images/americano.jpg", "imageHint": "americano coffee" },
+  { "type": "coffee", "id": "cappuccino", "name": "Cappuccino", "description": "Espresso, steamed milk, and a thick layer of foam.", "price": 4.25, "image": "/images/cappuccino.jpg", "imageHint": "cappuccino foam" },
+  { "type": "snack", "id": "chocolate-chip-cookie", "name": "Chocolate Chip Cookie", "description": "Classic cookie, soft and chewy with melted chocolate.", "price": 2.25, "image": "/images/chocolate_chip.jpg", "imageHint": "chocolate cookie" },
+  { "type": "snack", "id": "blueberry-muffin", "name": "Blueberry Muffin", "description": "A fluffy muffin bursting with fresh blueberries.", "price": 3.00, "image": "/images/blueberry_muffin.jpg", "imageHint": "blueberry muffin" },
+  { "type": "snack", "id": "almond-croissant", "name": "Almond Croissant", "description": "Buttery, flaky, and filled with sweet almond paste.", "price": 3.75, "image": "/images/almond_croissant.jpg", "imageHint": "almond croissant" },
+  { "type": "snack", "id": "cinnamon-roll", "name": "Cinnamon Roll", "description": "Sweet dough with a cinnamon-sugar filling, topped with icing.", "price": 3.50, "image": "/images/cinnamon_rolls.jpg", "imageHint": "cinnamon roll" },
+  { "type": "snack", "id": "banana-bread-slice", "name": "Banana Bread Slice", "description": "Moist and delicious, a perfect comfort snack.", "price": 2.75, "image": "/images/banana_bread.jpg", "imageHint": "banana bread" },
+  { "type": "snack", "id": "cheese-danish", "name": "Cheese Danish", "description": "Flaky pastry with a sweet cream cheese filling.", "price": 3.25, "image": "/images/cheese_danish.jpg", "imageHint": "cheese danish" }
+]

@@ -1,0 +1,32 @@
+
+{
+  "products": [
+    { "type": "coffee", "id": "classic-espresso", "name": "Classic Espresso", "description": "A rich and aromatic shot of pure coffee.", "price": 2.50, "image": "https://placehold.co/600x400.png", "imageHint": "espresso shot" },
+    { "type": "coffee", "id": "caramel-latte", "name": "Caramel Latte", "description": "Espresso with steamed milk and a sweet caramel swirl.", "price": 4.50, "image": "https://placehold.co/600x400.png", "imageHint": "latte art" },
+    { "type": "coffee", "id": "iced-mocha", "name": "Iced Mocha", "description": "Chilled espresso, milk, and chocolate over ice.", "price": 4.75, "image": "https://placehold.co/600x400.png", "imageHint": "iced coffee" },
+    { "type": "coffee", "id": "flat-white", "name": "Flat White", "description": "Velvety microfoam over a shot of espresso.", "price": 4.00, "image": "https://placehold.co/600x400.png", "imageHint": "flat white coffee" },
+    { "type": "coffee", "id": "americano", "name": "Americano", "description": "Espresso shots topped with hot water.", "price": 3.00, "image": "https://placehold.co/600x400.png", "imageHint": "americano coffee" },
+    { "type": "coffee", "id": "cappuccino", "name": "Cappuccino", "description": "Espresso, steamed milk, and a thick layer of foam.", "price": 4.25, "image": "https://placehold.co/600x400.png", "imageHint": "cappuccino foam" },
+    { "type": "snack", "id": "chocolate-chip-cookie", "name": "Chocolate Chip Cookie", "description": "Classic cookie, soft and chewy with melted chocolate.", "price": 2.25, "image": "https://placehold.co/600x400.png", "imageHint": "chocolate cookie" },
+    { "type": "snack", "id": "blueberry-muffin", "name": "Blueberry Muffin", "description": "A fluffy muffin bursting with fresh blueberries.", "price": 3.00, "image": "https://placehold.co/600x400.png", "imageHint": "blueberry muffin" },
+    { "type": "snack", "id": "almond-croissant", "name": "Almond Croissant", "description": "Buttery, flaky, and filled with sweet almond paste.", "price": 3.75, "image": "https://placehold.co/600x400.png", "imageHint": "almond croissant" },
+    { "type": "snack", "id": "cinnamon-roll", "name": "Cinnamon Roll", "description": "Sweet dough with a cinnamon-sugar filling, topped with icing.", "price": 3.50, "image": "https://placehold.co/600x400.png", "imageHint": "cinnamon roll" },
+    { "type": "snack", "id": "banana-bread-slice", "name": "Banana Bread Slice", "description": "Moist and delicious, a perfect comfort snack.", "price": 2.75, "image": "https://placehold.co/600x400.png", "imageHint": "banana bread" },
+    { "type": "snack", "id": "cheese-danish", "name": "Cheese Danish", "description": "Flaky pastry with a sweet cream cheese filling.", "price": 3.25, "image": "https://placehold.co/600x400.png", "imageHint": "cheese danish" }
+  ],
+  "ingredients": [
+    { "type": "milk", "name": "Dairy Milk", "price": 0.5, "inStock": true },
+    { "type": "milk", "name": "Oat Milk", "price": 1.0, "inStock": true },
+    { "type": "milk", "name": "Almond Milk", "price": 1.0, "inStock": true },
+    { "type": "milk", "name": "Soy Milk", "price": 0.75, "inStock": true },
+    { "type": "flavor", "name": "Vanilla", "price": 0.5, "inStock": true },
+    { "type": "flavor", "name": "Caramel", "price": 0.5, "inStock": true },
+    { "type": "flavor", "name": "Hazelnut", "price": 0.5, "inStock": true },
+    { "type": "flavor", "name": "Mocha", "price": 0.75, "inStock": true },
+    { "type": "flavor", "name": "Peppermint", "price": 0.75, "inStock": false },
+    { "type": "topping", "name": "Whipped Cream", "price": 0.75, "inStock": true },
+    { "type": "topping", "name": "Chocolate Drizzle", "price": 0.5, "inStock": true },
+    { "type": "topping", "name": "Caramel Drizzle", "price": 0.5, "inStock": true },
+    { "type": "topping", "name": "Cinnamon", "price": 0.25, "inStock": false }
+  ]
+}
